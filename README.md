@@ -31,13 +31,14 @@
 ---
 
 ### 4. แหล่งที่มาของข้อมูล (Data Source)
-* **Dataset:** Hospital Beds Management Dataset (ประกอบด้วย 4 ตารางหลัก: `patients.csv`, `services_weekly.csv`, `staff.csv`, `staff_schedule.csv`)
-* **ลักษณะข้อมูล:** ข้อมูลการดำเนินงานรายสัปดาห์ (52 สัปดาห์) และข้อมูลผู้ป่วยรายบุคคลจำนวน 1,000 ราย สำหรับงาน Exploratory Data Analysis (EDA)
+* **Dataset:** Hospital Beds Management Dataset 
+* **ลักษณะข้อมูล:** ข้อมูลการดำเนินงานรายสัปดาห์ (52 สัปดาห์) และข้อมูลผู้ป่วยรายบุคคลจำนวน 1,000 ราย 
+* **Source:** Kaggle (https://www.kaggle.com/datasets/jaderz/hospital-beds-management)
 
 ---
 
 ### 5. Hospital Beds Dataset Data Dictionary
-
+(ประกอบด้วย 4 ตารางหลัก: `patients.csv`, `services_weekly.csv`, `staff.csv`, `staff_schedule.csv`)
 #### ตารางที่ 1: `patients.csv` (ข้อมูลผู้ป่วย 1,000 ราย)
 | ชื่อคอลัมน์ (Column Name) | ประเภทข้อมูล (Data Type) | คำอธิบาย (Description) | ค่าที่เป็นไปได้ / ช่วงข้อมูล (Values / Range) |
 | :--- | :--- | :--- | :--- |
